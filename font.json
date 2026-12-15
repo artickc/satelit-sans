@@ -1,0 +1,33 @@
+{
+  "family": "Satelit.md Sans",
+  "version": "1.000",
+  "copyright": "Copyright 2026 Satelit.md (https://satelit.md), with Reserved Font Name \"Satelit\"",
+  "base": "Commissioner 1.012",
+  "upstream": "https://github.com/kosbarts/Commissioner",
+  "ref": "master",
+  "commit": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
+  "source": "sources/commissioner/Commissioner.glyphs",
+  "license": "sources/commissioner/OFL.txt",
+  "base_copyright": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)",
+  "base_designer": "Kostas Bartsokas",
+  "idea": "Commissioner with its flare axis fixed half way: a humanist sans with soft, flared stroke ends",
+  "idea_ro": "Commissioner cu axa „flare” fixată la jumătate: un sans umanist, cu capete de linie ușor evazate",
+  "pin": {
+    "slnt": 0,
+    "VOLM": 0,
+    "FLAR": 50
+  },
+  "lift": 24,
+  "wght": [
+    300,
+    800
+  ],
+  "static": [
+    300,
+    400,
+    500,
+    600,
+    700,
+    800
+  ]
+}

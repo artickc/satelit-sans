@@ -1,0 +1,36 @@
+FONTLOG for Satelit.md Sans
+===========================
+
+Satelit.md Sans is the typeface of Satelit (https://satelit.md) for Romanian, Russian, Ukrainian and English. It is a
+Modified Version of Commissioner, built from Commissioner's own source with one command (build.py).
+
+Base (downloaded from its official upstream repository; the source files are unchanged in sources/commissioner/):
+- Commissioner 1.012, https://github.com/kosbarts/Commissioner, commit 7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1,
+  sources/Commissioner.glyphs, with its OFL.txt and AUTHORS.txt. Designer: Kostas Bartsokas. OFL 1.1, no Reserved
+  Font Name.
+
+ChangeLog
+---------
+15 December 2026 (version 1.000)
+- Compiled from the upstream source with fontmake. Axes: Flare fixed at 50, Volume at 0, Slant at 0; weight limited
+  to 300-800 (default 400). Outlines, widths and kerning otherwise unchanged; no glyph was drawn or edited.
+- Names: "Satelit.md Sans" (PostScript SatelitmdSans; name IDs 1-6, 8-14, 25, the named weights Light to ExtraBold and
+  STAT). The copyright line of Satelit.md follows Commissioner's in name ID 0. Vendor ID NONE. Version 1.000.
+- Vertical metrics: the line box keeps Commissioner's height (ascent + descent), split so that ascent minus descent
+  equals the cap height plus 0.012 em ("lift" in font.json). Capital letters now sit in the middle of the line box
+  (Commissioner put them about 0.05 em low), so a one-line label in a button is centred by its box alone; the small
+  lift keeps the breve of Ă and the comma of ș inside a box that clips at line-height 1.3 after Chrome rounds the
+  metrics to whole pixels. hhea and OS/2 typo metrics carry the new split,
+  USE_TYPO_METRICS is set, the line gap is 0; usWinAscent and usWinDescent stay at the glyphs' extremes, so Windows
+  clips no accent.
+- Outputs: the variable font (fonts/variable/SatelitmdSans[wght].ttf); six static TTFs, 300 to 800
+  (fonts/static/); web fonts (fonts/webfonts/): one woff2 per subset (latin, ro, cyrillic, latin-ext) keeping the
+  features in subsets.json, and satelit-sans.woff2 with every letter and feature. css/satelit-sans.css holds the
+  @font-face rules; css/fallback.css a fallback face (Arial adjusted to the font's width and line box, fallback.py).
+- Reserved Font Name "Satelit" declared, with a written permission for copies that differ only by subsetting or
+  format conversion to keep the name (OFL.txt).
+
+Acknowledgements
+----------------
+Satelit.md Sans would not exist without the work of Kostas Bartsokas and the Commissioner Project Authors. Their names
+are given to credit them, not to promote Satelit.md Sans (OFL condition 4).
